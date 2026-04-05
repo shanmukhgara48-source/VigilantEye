@@ -1,0 +1,31 @@
+{
+  "name": "vigilanteye-extension",
+  "displayName": "VigilantEye Deepfake Detector",
+  "version": "1.0.0",
+  "description": "Real-time deepfake detection via multi-modal biological verification",
+  "private": true,
+  "scripts": {
+    "dev": "plasmo dev",
+    "build": "plasmo build",
+    "package": "plasmo package"
+  },
+  "dependencies": {
+    "plasmo": "0.88.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@plasmohq/messaging": "0.6.2",
+    "@types/chrome": "0.0.268",
+    "@types/react": "18.2.79",
+    "@types/react-dom": "18.2.25",
+    "typescript": "5.4.5"
+  },
+  "manifest": {
+    "host_permissions": ["https://meet.google.com/*"],
+    "permissions": ["activeTab", "tabs", "tabCapture", "storage"],
+    "content_security_policy": {
+      "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+    }
+  }
+}
